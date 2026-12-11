@@ -35,13 +35,14 @@
           <li><a href="katalog.html" class="nav-link">Katalog Tanaman</a></li>
           <li><a href="filosofi.html" class="nav-link">Filosofi & Makna</a></li>
           <li><a href="panduan.html" class="nav-link">Panduan Rawat</a></li>
+          <li><a href="katalog.html#pemesanan" class="nav-link">Pemesanan</a></li>
         </ul>
       </nav>
 
-      <!-- Aksi Navigasi (Tema & Counter) -->
+      <!-- Aksi Navigasi-->
       <div class="nav-actions">
 
-        <!-- Tombol Ganti Tema (Dark / Light Mode) -->
+        <!-- Tombol Ganti Tema  -->
         <button class="icon-btn" id="theme-toggle-btn" title="Ganti Tema Siang/Malam" aria-label="Ganti Tema">
           <span id="theme-icon">🌙</span>
         </button>
@@ -59,10 +60,6 @@
 <section class="hero-section" id="beranda">
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="hero-badge">
-            <span>🌿</span>
-            <span>Tugas Akhir Pemrograman Web 1</span>
-          </div>
           <h1 class="hero-title">
             Menyelami Alam: Makna, <span>Filosofi Hidup</span>, dan Seni Merawat Tanaman.
           </h1>
@@ -71,7 +68,7 @@
           <!-- Statistik Pencapaian Web -->
           <div class="hero-stats">
             <div class="stat-item">
-              <h3>16+</h3>
+              <h3>5+</h3>
               <p>Spesies Terverifikasi</p>
             </div>
             <div class="stat-item">
@@ -94,33 +91,74 @@
               onerror="this.onerror=null; this.src='med/plant-fallback.svg';"
             />
             <div class="hero-card-caption">
-              <h4 align="center">Monstera Deliciosa</h4>
+              <h4 align="center"><i>Monstera Deliciosa</i></h4>
             </div>
           </div>
         </div>
       </div>
     </section>
-
-    
-
-
-
-
-
     <!-- 3. KUTIPAN FILOSOFI HARIAN (QUOTE BANNER) -->
     <section class="quote-banner-section">
       <div class="container">
         <div class="quote-banner-card">
-          <span class="quote-tag">✦ Filosofi Tanaman Hari Ini</span>
+          <span class="quote-tag">Filosofi Tanaman Hari Ini</span>
           <p class="quote-text" id="quote-text">
             “Belajarlah dari tanaman: ia tumbuh dalam kesunyian, berakar dalam kerendahan hati, dan mekar untuk memberi keindahan bagi semesta.”
           </p>
           <div class="quote-footer">
             <span class="quote-author" id="quote-author">— Filosofi Botani (Monstera & Anggrek)</span>
             <button class="quote-shuffle-btn" id="quote-shuffle-btn" title="Ganti Kutipan Filosofi">
-              <span>Acak Kutipan</span> 🔄
+              <span>Acak Kutipan</span> 🌰
             </button>
           </div>
+        </div>
+      </div>
+    </section>
+    <!-- 4. MULTIMEDIA BOTANI: AUDIO & VIDEO -->
+    <section class="media-section" id="media-botani">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Multimedia Botani</span>
+          <h2 class="section-title">Audio Relaksasi &amp; Video Edukasi</h2>
+          <p class="section-subtitle">
+            Nikmati harmoni suara alam sembari menyimak panduan visual merawat tanaman hias di rumah.
+          </p>
+        </div>
+
+        <div class="media-grid">
+          <article class="media-card">
+            <div>
+              <h3>🎧 Audio Relaksasi Taman Botani</h3>
+              <p>
+                Dengarkan alunan harmoni lembut untuk menemani waktu berkebun, menyiram, dan menikmati ketenangan bersama tanaman hias Anda.
+              </p>
+            </div>
+            <div class="audio-player-box">
+              <strong>Harmoni Alam — Kang Maman Plants</strong>
+              <audio controls preload="metadata">
+                <source src="med/suara-alam.wav" type="audio/wav" />
+                Browser Anda tidak mendukung elemen audio HTML5.
+              </audio>
+            </div>
+          </article>
+
+          <article class="media-card">
+            <div>
+              <h3>🎬 Video Panduan Merawat Tanaman</h3>
+              <p>
+                Tonton panduan ringkas mengenai teknik penyiraman, pencahayaan, dan perawatan dasar tanaman hias indoor agar tumbuh subur.
+              </p>
+            </div>
+            <div class="video-wrapper">
+              <iframe
+                src="https://www.youtube.com/embed/J11Qme3vAio"
+                title="Video Panduan Merawat Tanaman Hias"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -137,7 +175,6 @@
             <strong>Nama:</strong> Aisyah Nurul Hidayah<br />
             <strong>NIM:</strong> 241011401239<br />
             <strong>Mata Kuliah:</strong> Pemrograman Web 1<br />
-            <strong>Status:</strong> Tugas Akhir Pengembangan<br />
           </p>
         </div>
       </div>

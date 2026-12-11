@@ -1,12 +1,3 @@
-/**
- * DATA TANAMAN - FLORAPEDIA
- * Tugas Akhir Mata Kuliah: Pemrograman Web 1
- * 
- * 100% TANPA DATABASE:
- * Seluruh data disimpan langsung dalam berkas lokal ini (Array of Objects).
- * Seluruh aset gambar tersimpan di folder lokal `med/`.
- */
-
 const plantsData = [
   {
     id: "monstera",
@@ -28,7 +19,7 @@ const plantsData = [
   },
   {
     id: "sansevieria",
-    name: "Lidah Mertua (Sansevieria)",
+    name: "Lidah Mertua",
     scientificName: "Sansevieria trifasciata / Dracaena trifasciata",
     category: "daun",
     categoryLabel: "Tanaman Hias Daun",
@@ -46,7 +37,7 @@ const plantsData = [
   },
   {
     id: "lucky-bamboo",
-    name: "Bambu Rejeki (Lucky Bamboo)",
+    name: "Bambu Rejeki",
     scientificName: "Dracaena sanderiana",
     category: "daun",
     categoryLabel: "Tanaman Hias Daun & Air",
@@ -64,7 +55,7 @@ const plantsData = [
   },
   {
     id: "melati-putih",
-    name: "Melati Putih (Puspa Bangsa)",
+    name: "Melati Putih",
     scientificName: "Jasminum sambac",
     category: "bunga",
     categoryLabel: "Tanaman Hias Bunga",
@@ -82,7 +73,7 @@ const plantsData = [
   },
   {
     id: "anggrek-bulan",
-    name: "Anggrek Bulan (Puspa Pesona)",
+    name: "Anggrek Bulan",
     scientificName: "Phalaenopsis amabilis",
     category: "bunga",
     categoryLabel: "Tanaman Hias Bunga",
@@ -100,7 +91,7 @@ const plantsData = [
   },
   {
     id: "jade-plant",
-    name: "Jade Plant (Pohon Giok)",
+    name: "Jade Plant",
     scientificName: "Crassula ovata",
     category: "sukulen",
     categoryLabel: "Tanaman Sukulen & Kaktus",
@@ -118,7 +109,7 @@ const plantsData = [
   },
   {
     id: "aloe-vera",
-    name: "Lidah Buaya (Aloe Vera)",
+    name: "Lidah Buaya",
     scientificName: "Aloe barbadensis miller",
     category: "herbal",
     categoryLabel: "Tanaman Herbal & Obat",
@@ -136,7 +127,7 @@ const plantsData = [
   },
   {
     id: "calathea",
-    name: "Calathea (Tanaman Doa)",
+    name: "Calathea",
     scientificName: "Calathea makoyana / Goeppertia",
     category: "daun",
     categoryLabel: "Tanaman Hias Daun",
@@ -154,7 +145,7 @@ const plantsData = [
   },
   {
     id: "bonsai-beringin",
-    name: "Bonsai Beringin (Ficus Bonsai)",
+    name: "Bonsai Beringin",
     scientificName: "Ficus microcarpa / retusa",
     category: "bonsai",
     categoryLabel: "Bonsai & Seni Tanaman",
@@ -172,7 +163,7 @@ const plantsData = [
   },
   {
     id: "sirih-gading",
-    name: "Sirih Gading (Golden Pothos)",
+    name: "Sirih Gading",
     scientificName: "Epipremnum aureum",
     category: "daun",
     categoryLabel: "Tanaman Hias Daun",
@@ -190,7 +181,7 @@ const plantsData = [
   },
   {
     id: "teratai",
-    name: "Bunga Teratai (Water Lily)",
+    name: "Bunga Teratai",
     scientificName: "Nymphaea",
     category: "bunga",
     categoryLabel: "Tanaman Hias Bunga & Air",
@@ -208,7 +199,7 @@ const plantsData = [
   },
   {
     id: "lavender",
-    name: "Lavender (Aromatik)",
+    name: "Lavender",
     scientificName: "Lavandula angustifolia",
     category: "herbal",
     categoryLabel: "Tanaman Herbal & Aromatik",
@@ -226,7 +217,7 @@ const plantsData = [
   },
   {
     id: "aglaonema",
-    name: "Aglaonema (Sri Rejeki)",
+    name: "Aglaonema",
     scientificName: "Aglaonema commutatum",
     category: "daun",
     categoryLabel: "Tanaman Hias Daun",
@@ -243,25 +234,8 @@ const plantsData = [
     image: "med/aglaonema.jpg"
   },
   {
-    id: "kaktus-centong",
-    name: "Kaktus Centong (Opuntia)",
-    scientificName: "Opuntia ficus-indica",
-    category: "sukulen",
-    categoryLabel: "Tanaman Sukulen & Kaktus",
-    difficulty: "sangat-mudah",
-    difficultyLabel: "Sangat Mudah",
-    light: "terik",
-    lightLabel: "Matahari Terik Sepanjang Hari",
-    waterInterval: 14,
-    waterLabel: "2 - 3 Minggu Sekali",
-    tagline: "Simbol Ketabahan di Tengah Kegersangan",
-    summary: "Kaktus dengan batang pipih menyerupai centong yang dilapisi duri halus pelindung, sangat tahan terhadap cuaca ekstrem.",
-    philosophy: "Kaktus Centong mampu bertahan hidup dan menghasilkan buah manis di padang gurun yang paling gersang sekalipun. Filosofinya mengajarkan arti ketabahan sejati: bahwa masa-masa sulit (kegersangan hidup) bukanlah alasan untuk menyerah, melainkan kesempatan untuk mengoptimalkan potensi diri yang terdalam.",
-    image: "med/kaktus-centong.jpg"
-  },
-  {
     id: "rosemary",
-    name: "Rosemary (Herbal Mediterania)",
+    name: "Rosemary",
     scientificName: "Salvia rosmarinus",
     category: "herbal",
     categoryLabel: "Tanaman Herbal & Dapur",
@@ -279,7 +253,7 @@ const plantsData = [
   },
   {
     id: "mawar-merah",
-    name: "Bunga Mawar (Pohon Mawar)",
+    name: "Bunga Mawar",
     scientificName: "Rosa damascena / hybrida",
     category: "bunga",
     categoryLabel: "Tanaman Hias Bunga",
@@ -322,6 +296,6 @@ const plantQuotes = [
     quote: "Bambu mengajarkan fleksibilitas: meliuklah saat badai menghadang, namun jangan pernah mencabut akar integritasmu.",
     author: "Filosofi Bambu",
     plantRef: "Bambu Rejeki"
-  }
+  },
 ];
 

@@ -1,18 +1,3 @@
-/**
- * FLORAPEDIA - LOGIKA INTERAKTIF UTAMA (APP.JS)
- * Tugas Akhir Mata Kuliah: Pemrograman Web 1
- * 
- * Fitur:
- * 1. Rendering Dinamis Katalog Tanaman dari data.js
- * 2. Pencarian Real-Time & Multi-Filter Kategori, Cahaya, Kesulitan
- * 3. Modal Dialog Interaktif & Tab Navigasi Perawatan
- * 4. Sistem Favorit Persisten dengan Web Storage (localStorage)
- * 5. Kuis Rekomendasi Tanaman Karaktermu
- * 6. Kalkulator Jadwal Penyiraman Cerdas
- * 7. Dark/Light Theme Switcher dengan Penyimpanan Preferensi
- * 8. Validasi Formulir Konsultasi & Toast Notification
- */
-
 document.addEventListener("DOMContentLoaded", () => {
   // --- INISIALISASI VARIABEL GLOBAL & STATE ---
   let currentCategory = "semua";
@@ -65,9 +50,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const quoteAuthor = document.getElementById("quote-author");
   const quoteShuffleBtn = document.getElementById("quote-shuffle-btn");
 
-  /* ==========================================================================
-     1. SISTEM TEMA GELAP / TERANG (DARK MODE)
-     ========================================================================== */
+  /*1. SISTEM TEMA GELAP / TERANG (DARK MODE) */
   const savedTheme = localStorage.getItem("florapedia_theme") || "light";
   applyTheme(savedTheme);
 
@@ -90,9 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  /* ==========================================================================
-     2. RENDERING KATALOG TANAMAN & PENYARINGAN (FILTER & SEARCH)
-     ========================================================================== */
+  /* 2. RENDERING KATALOG TANAMAN & PENYARINGAN (FILTER & SEARCH)*/
   function filterAndRenderPlants() {
     let filtered = plantsData.filter((plant) => {
       // Filter Kategori
@@ -199,7 +180,7 @@ document.addEventListener("DOMContentLoaded", () => {
       })
       .join("");
 
-    // Pasang Event Listener ke Tombol di setiap Card
+
     attachCardListeners(targetContainer);
   }
 
@@ -235,7 +216,7 @@ document.addEventListener("DOMContentLoaded", () => {
     showToast("Filter berhasil di-reset");
   }
 
-  // Event Listeners Input Pencarian
+ 
   if (searchInput) {
     searchInput.addEventListener("input", (e) => {
       searchQuery = e.target.value;
@@ -256,7 +237,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Event Listener Tombol Kategori
   categoryPills.forEach((pill) => {
     pill.addEventListener("click", () => {
       categoryPills.forEach((p) => p.classList.remove("active"));
@@ -266,7 +246,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Dropdown Filter Tambahan
+
   if (filterDifficulty) {
     filterDifficulty.addEventListener("change", (e) => {
       currentDifficulty = e.target.value;
@@ -288,9 +268,9 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  /* ==========================================================================
-     3. SISTEM MODAL POPUP DETAIL TANAMAN
-     ========================================================================== */
+  
+
+
   function openPlantModal(plantId) {
     const plant = plantsData.find((p) => p.id === plantId);
     if (!plant || !modalOverlay) return;
@@ -350,9 +330,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  /* ==========================================================================
-     5. KUTIPAN FILOSOFI HARIAN (QUOTE SHUFFLE)
-     ========================================================================== */
+
   let currentQuoteIndex = 0;
   function showQuote(index) {
     if (!quoteText || !quoteAuthor || plantQuotes.length === 0) return;
@@ -369,9 +347,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   showQuote(currentQuoteIndex);
 
-  /* ==========================================================================
-     9. TOAST NOTIFICATION & BACK TO TOP & HAMBURGER
-     ========================================================================== */
+
   let toastTimer;
   function showToast(message, duration = 3000) {
     if (!toast || !toastMsg) return;
@@ -400,13 +376,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Hamburger Menu Mobile
+  // hmbr mobile
   if (hamburgerBtn && navLinks) {
     hamburgerBtn.addEventListener("click", () => {
       navLinks.classList.toggle("open");
     });
 
-    // Tutup nav saat link diklik
+    // ttp nav
     navLinks.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
         navLinks.classList.remove("open");
@@ -414,7 +390,116 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Inisialisasi Tampilan Awal
+  /* 5. FORM PEMESANAN TANAMAN (KATALOG) */
+  function initOrderForm() {
+    const orderForm = document.getElementById("pemesanan-form");
+    if (!orderForm) return;
+
+    const namaInput = document.getElementById("nama");
+    const jenisSelect = document.getElementById("jenis");
+    const ukuranSelect = document.getElementById("ukuran");
+    const jumlahInput = document.getElementById("jumlah");
+    const catatanInput = document.getElementById("catatan");
+
+    const hasilNama = document.getElementById("hasil-nama");
+    const hasilJenis = document.getElementById("hasil-jenis");
+    const hasilUkuran = document.getElementById("hasil-ukuran");
+    const hargaSatuanEl = document.getElementById("harga-satuan");
+    const hasilJumlah = document.getElementById("hasil-jumlah");
+    const totalEl = document.getElementById("total");
+    const btnWhatsapp = document.getElementById("btn-whatsapp");
+
+    const basePrices = {
+      "Monstera Deliciosa": 85000,
+      "Lidah Mertua": 35000,
+      "Bambu Rejeki": 40000,
+      "Melati Putih": 45000,
+      "Anggrek Bulan": 120000,
+      "Jade Plant": 50000,
+      "Pucuk Merah": 30000,
+      "Aglonema": 65000,
+      "Pucuk Ungu": 35000,
+      "Cabang Dara": 40000
+    };
+
+    const sizeMultipliers = {
+      "Stekan": 0.6,
+      "Polybag 25": 1.0,
+      "Polybag 35": 1.5,
+      "Karung 25": 2.2
+    };
+
+    const formatRupiah = (amount) =>
+      new Intl.NumberFormat("id-ID", {
+        style: "currency",
+        currency: "IDR",
+        maximumFractionDigits: 0
+      }).format(amount);
+
+    let lastOrder = null;
+
+    function calculateOrder() {
+      const nama = namaInput.value.trim();
+      const jenis = jenisSelect.value;
+      const ukuran = ukuranSelect.value;
+      const jumlah = parseInt(jumlahInput.value, 10) || 0;
+      const catatan = catatanInput ? catatanInput.value.trim() : "";
+
+      if (!nama || !jenis || !ukuran || jumlah < 1) {
+        return false;
+      }
+
+      const base = basePrices[jenis] || 40000;
+      const multiplier = sizeMultipliers[ukuran] || 1.0;
+      const hargaSatuan = Math.round((base * multiplier) / 1000) * 1000;
+      const totalHarga = hargaSatuan * jumlah;
+
+      hasilNama.textContent = nama;
+      hasilJenis.textContent = jenis;
+      hasilUkuran.textContent = ukuran;
+      hargaSatuanEl.textContent = formatRupiah(hargaSatuan);
+      hasilJumlah.textContent = `${jumlah} tanaman`;
+      totalEl.textContent = formatRupiah(totalHarga);
+
+      lastOrder = { nama, jenis, ukuran, jumlah, hargaSatuan, totalHarga, catatan };
+      return true;
+    }
+
+    orderForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (calculateOrder()) {
+        showToast("Rincian pemesanan berhasil dihitung!");
+      }
+    });
+
+    if (btnWhatsapp) {
+      btnWhatsapp.addEventListener("click", () => {
+        if (!lastOrder && !calculateOrder()) {
+          showToast("Lengkapi form pemesanan terlebih dahulu");
+          orderForm.reportValidity();
+          return;
+        }
+
+        const lines = [
+          "Halo Kang Maman Plants, saya ingin memesan tanaman:",
+          `- Nama: ${lastOrder.nama}`,
+          `- Tanaman: ${lastOrder.jenis}`,
+          `- Ukuran: ${lastOrder.ukuran}`,
+          `- Jumlah: ${lastOrder.jumlah} tanaman`,
+          `- Harga Satuan: ${formatRupiah(lastOrder.hargaSatuan)}`,
+          `- Total Harga: ${formatRupiah(lastOrder.totalHarga)}`
+        ];
+        if (lastOrder.catatan) {
+          lines.push(`- Catatan: ${lastOrder.catatan}`);
+        }
+
+        const waUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(lines.join("\n"))}`;
+        window.open(waUrl, "_blank", "noopener,noreferrer");
+      });
+    }
+  }
+
+  // Inisialisasi tampilan awal
   filterAndRenderPlants();
-  calculateWatering();
+  initOrderForm();
 });
