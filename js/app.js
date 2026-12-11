@@ -216,7 +216,7 @@ document.addEventListener("DOMContentLoaded", () => {
     showToast("Filter berhasil di-reset");
   }
 
- 
+
   if (searchInput) {
     searchInput.addEventListener("input", (e) => {
       searchQuery = e.target.value;
@@ -268,7 +268,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  
+
 
 
   function openPlantModal(plantId) {
@@ -493,7 +493,7 @@ document.addEventListener("DOMContentLoaded", () => {
           lines.push(`- Catatan: ${lastOrder.catatan}`);
         }
 
-        const waUrl = `https://wa.me/6281234567890?text=${encodeURIComponent(lines.join("\n"))}`;
+        const waUrl = `https://wa.me/6285780451803?text=${encodeURIComponent(lines.join("\n"))}`;
         window.open(waUrl, "_blank", "noopener,noreferrer");
       });
     }
