@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -7,17 +8,21 @@
   <title>Kang Maman Plants | Beranda</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body>
-<header class="site-header">
+  <header class="site-header">
     <div class="container navbar">
-<!-- identitas dan logo -->
+      <!-- identitas dan logo -->
       <a href="index.html" class="brand-logo" aria-label="Beranda">
         <div class="brand-icon">
-<!-- ikon daun -->
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <!-- ikon daun -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
             <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
           </svg>
@@ -57,7 +62,7 @@
     </div>
   </header>
   <main>
-<section class="hero-section" id="beranda">
+    <section class="hero-section" id="beranda">
       <div class="container hero-grid">
         <div class="hero-content">
           <h1 class="hero-title">
@@ -85,11 +90,8 @@
         <!-- Visual Hero Interaktif Kanan -->
         <div class="hero-visual-card">
           <div class="hero-main-card">
-            <img 
-              src="med/monstera.jpg" 
-              alt="Monstera Deliciosa - Simbol Pertumbuhan"
-              onerror="this.onerror=null; this.src='med/plant-fallback.svg';"
-            />
+            <img src="med/monstera.jpg" alt="Monstera Deliciosa - Simbol Pertumbuhan"
+              onerror="this.onerror=null; this.src='med/plant-fallback.svg';" />
             <div class="hero-card-caption">
               <h4 align="center"><i>Monstera Deliciosa</i></h4>
             </div>
@@ -103,7 +105,8 @@
         <div class="quote-banner-card">
           <span class="quote-tag">Filosofi Tanaman Hari Ini</span>
           <p class="quote-text" id="quote-text">
-            “Belajarlah dari tanaman: ia tumbuh dalam kesunyian, berakar dalam kerendahan hati, dan mekar untuk memberi keindahan bagi semesta.”
+            “Belajarlah dari tanaman: ia tumbuh dalam kesunyian, berakar dalam kerendahan hati, dan mekar untuk memberi
+            keindahan bagi semesta.”
           </p>
           <div class="quote-footer">
             <span class="quote-author" id="quote-author">— Filosofi Botani (Monstera & Anggrek)</span>
@@ -114,56 +117,37 @@
         </div>
       </div>
     </section>
-    <!-- 4. MULTIMEDIA BOTANI: AUDIO & VIDEO -->
+    <!-- 4. AUDIO & VIDEO -->
     <section class="media-section" id="media-botani">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Multimedia Botani</span>
-          <h2 class="section-title">Audio Relaksasi &amp; Video Edukasi</h2>
-          <p class="section-subtitle">
-            Nikmati harmoni suara alam sembari menyimak panduan visual merawat tanaman hias di rumah.
-          </p>
-        </div>
+        <h2 class="section-title" style="margin-bottom: 1.5rem;">Audio &amp; Video</h2>
 
         <div class="media-grid">
-          <article class="media-card">
-            <div>
-              <h3>🎧 Audio Relaksasi Taman Botani</h3>
-              <p>
-                Dengarkan alunan harmoni lembut untuk menemani waktu berkebun, menyiram, dan menikmati ketenangan bersama tanaman hias Anda.
-              </p>
-            </div>
-            <div class="audio-player-box">
-              <strong>Harmoni Alam — Kang Maman Plants</strong>
-              <audio controls preload="metadata">
-                <source src="med/suara-alam.wav" type="audio/wav" />
-                Browser Anda tidak mendukung elemen audio HTML5.
-              </audio>
-            </div>
-          </article>
+          <div class="media-card">
+            <h3>Audio</h3>
+            <audio controls preload="metadata" style="width: 100%;">
+              <source src="med/suara-alam.wav" type="audio/wav" />
+              Browser Anda tidak mendukung elemen audio HTML5.
+            </audio>
+          </div>
 
-          <article class="media-card">
-            <div>
-              <h3>🎬 Video Panduan Merawat Tanaman</h3>
-              <p>
-                Tonton panduan ringkas mengenai teknik penyiraman, pencahayaan, dan perawatan dasar tanaman hias indoor agar tumbuh subur.
-              </p>
-            </div>
+          <div class="media-card">
+            <h3>Video</h3>
             <div class="video-wrapper">
               <iframe
-                src="https://www.youtube.com/embed/J11Qme3vAio"
-                title="Video Panduan Merawat Tanaman Hias"
+                src="https://www.youtube.com/embed/mKdoQuZ-i0w?si=2TFL5r6152i8sNA7"
+                title="Video Tanaman"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowfullscreen
               ></iframe>
             </div>
-          </article>
+          </div>
         </div>
       </div>
     </section>
   </main>
-<footer class="site-footer">
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
@@ -183,10 +167,11 @@
       </div>
     </div>
   </footer>
-<button class="back-to-top" id="back-to-top" title="Kembali ke atas" aria-label="Kembali ke atas">
+  <button class="back-to-top" id="back-to-top" title="Kembali ke atas" aria-label="Kembali ke atas">
     ▲
   </button>
   <script src="js/data.js"></script>
   <script src="js/app.js"></script>
 </body>
+
 </html>

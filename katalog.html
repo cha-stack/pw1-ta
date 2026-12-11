@@ -128,21 +128,14 @@
 
     <section class="order-section" id="pemesanan">
       <div class="container">
-        <div class="section-header">
-          <span class="section-tag">Pemesanan Tanaman</span>
-          <h2 class="section-title">Form Pemesanan Tanaman</h2>
-          <p class="section-subtitle">
-            Pilih jenis tanaman dan ukuran kemasan yang diinginkan, hitung estimasi total harga, lalu kirim pesanan langsung via WhatsApp.
-          </p>
-        </div>
+        <h2 class="section-title" style="margin-bottom: 1.5rem;">Form Pemesanan Tanaman</h2>
 
         <div class="order-grid">
           <div class="order-card">
-            <h3>Data Pemesanan</h3>
             <form id="pemesanan-form">
               <div class="form-group">
-                <label class="form-label" for="nama">Nama Pemesan</label>
-                <input type="text" id="nama" class="form-control" placeholder="Masukkan nama lengkap Anda" required />
+                <label class="form-label" for="nama">Nama</label>
+                <input type="text" id="nama" class="form-control" placeholder="Nama lengkap" required />
               </div>
 
               <div class="form-group">
@@ -150,7 +143,7 @@
                 <select id="jenis" class="form-control" required>
                   <option value="">-- Pilih Tanaman --</option>
                   <option value="Monstera Deliciosa">Monstera Deliciosa</option>
-                  <option value="Lidah Mertua">Lidah Mertua (Sansevieria)</option>
+                  <option value="Lidah Mertua">Lidah Mertua</option>
                   <option value="Bambu Rejeki">Bambu Rejeki</option>
                   <option value="Melati Putih">Melati Putih</option>
                   <option value="Anggrek Bulan">Anggrek Bulan</option>
@@ -163,27 +156,22 @@
               </div>
 
               <div class="form-group">
-                <label class="form-label" for="ukuran">Ukuran &amp; Kemasan</label>
+                <label class="form-label" for="ukuran">Ukuran</label>
                 <select id="ukuran" class="form-control" required>
                   <option value="">-- Pilih Ukuran --</option>
-                  <option value="Stekan">Stekan / Bibit Awal</option>
+                  <option value="Stekan">Stekan</option>
                   <option value="Polybag 25">Polybag 25</option>
                   <option value="Polybag 35">Polybag 35</option>
-                  <option value="Karung 25">Karung 25 (Dewasa)</option>
+                  <option value="Karung 25">Karung 25</option>
                 </select>
               </div>
 
               <div class="form-group">
-                <label class="form-label" for="jumlah">Jumlah Tanaman</label>
+                <label class="form-label" for="jumlah">Jumlah</label>
                 <input type="number" id="jumlah" class="form-control" min="1" value="1" required />
               </div>
 
-              <div class="form-group">
-                <label class="form-label" for="catatan">Catatan Pengiriman (Opsional)</label>
-                <input type="text" id="catatan" class="form-control" placeholder="Contoh: Tambahkan kartu ucapan / kirim pagi" />
-              </div>
-
-              <button type="submit" class="btn-order-submit">Hitung Total Pesanan</button>
+              <button type="submit" class="btn-order-submit">Hitung Total</button>
             </form>
           </div>
 
@@ -191,7 +179,7 @@
             <h3>Rincian Pemesanan</h3>
             <div class="order-summary-list">
               <div class="order-summary-row">
-                <span>Nama Pemesan</span>
+                <span>Nama</span>
                 <strong id="hasil-nama">-</strong>
               </div>
               <div class="order-summary-row">
@@ -218,7 +206,7 @@
             </div>
 
             <button type="button" id="btn-whatsapp" class="btn-whatsapp">
-              <span>💬</span> Pesan via WhatsApp
+              Pesan via WhatsApp
             </button>
           </div>
         </div>
